@@ -1,62 +1,62 @@
 {
   "url": "https://clashnode.github.io/",
   "siteName": "clashnode.github.io",
-  "scrapedAt": "2026-12-08T08:34:57.461Z",
+  "scrapedAt": "2026-12-09T07:51:31.863Z",
   "articles": [
     {
-      "url": "https://clashnode.github.io/newly-discovered-nodes/index.html?date=2026-12-08",
-      "title": "12月08日更新20.2M/S，2026年最新高速Clash/V2ray订阅链接免费节点地址分享",
-      "scrapedAt": "2026-12-08T08:34:57.461Z",
+      "url": "https://clashnode.github.io/newly-discovered-nodes/index.html?date=2026-12-09",
+      "title": "12月09日更新20.2M/S，2026年最新高速Clash/V2ray订阅链接免费节点地址分享",
+      "scrapedAt": "2026-12-09T07:51:31.863Z",
       "subscriptionCount": 10,
       "subscriptions": [
         {
           "type": "Clash",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261208.yaml",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261209.yaml",
           "description": "Clash订阅链接"
         },
         {
           "type": "Clash",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261208.yaml",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261209.yaml",
           "description": "Clash订阅链接"
         },
         {
           "type": "Clash",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261208.yaml",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261209.yaml",
           "description": "Clash订阅链接"
         },
         {
           "type": "Clash",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261208.yaml",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261209.yaml",
           "description": "Clash订阅链接"
         },
         {
           "type": "Clash",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261208.yaml",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/4-20261209.yaml",
           "description": "Clash订阅链接"
         },
         {
           "type": "V2ray",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261208.txt",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/0-20261209.txt",
           "description": "V2ray订阅链接"
         },
         {
           "type": "V2ray",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261208.txt",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/1-20261209.txt",
           "description": "V2ray订阅链接"
         },
         {
           "type": "V2ray",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261208.txt",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/2-20261209.txt",
           "description": "V2ray订阅链接"
         },
         {
           "type": "V2ray",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261208.txt",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/3-20261209.txt",
           "description": "V2ray订阅链接"
         },
         {
           "type": "Sing-Box",
-          "url": "https://node.freeclashnode.com/uploads/2026/12/20261208.json",
+          "url": "https://node.freeclashnode.com/uploads/2026/12/20261209.json",
           "description": "Sing-Box订阅链接"
         }
       ]
